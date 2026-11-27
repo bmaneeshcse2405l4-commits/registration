@@ -1,0 +1,14 @@
+<students>
+<student>
+<id>101</id>
+<name>maneesh</name>
+<branch>cse</branch>
+<marks>90</marks>
+</student>
+<student>
+<id>102</id>
+<name>mani</name>
+<branch>ece</branch>
+<marks>90</marks>
+</student>
+</students>
